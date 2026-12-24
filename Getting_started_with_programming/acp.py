@@ -1,0 +1,11 @@
+#My friends favorite movies
+nixion=("the matrix")
+print("My friends favorite movie is", nixion)
+Jacob=("the lord of the rings")
+print("My friends favorite movie is", Jacob)    
+paul=("the hunger games")
+print("My friends favorite movie is", paul)
+jessica=("the notebook")
+print("My friends favorite movie is", jessica)
+hanz=("the dark knight")
+print("My friends favorite movie is", hanz) 
