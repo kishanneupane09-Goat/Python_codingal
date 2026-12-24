@@ -1,0 +1,13 @@
+#my daily routine
+print("i wake up at 6:00 am") 
+print("i brush my teeth and take a shower")
+print("i eat breakfast at 7:00 am")
+print("i go to school at 7:30 am")
+print("i attend classes from 8:00 am to 4:00 pm")
+print("i have lunch at 12:00 pm")
+print("i go home at 4:00 pm")   
+print("i do my homework from 4:30 pm to 6:00 pm")
+print("i go to my soccer practice at 6:30 pm")
+print("i get home at 8:30 pm")
+print("i eat dinner at 9:00 pm")
+print("i go to bed at 10:00 pm")
